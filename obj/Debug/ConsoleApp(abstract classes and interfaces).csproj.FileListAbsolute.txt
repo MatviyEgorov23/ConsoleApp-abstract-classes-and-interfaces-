@@ -1,0 +1,7 @@
+C:\С#\75\ConsoleApp(abstract classes and interfaces)\bin\Debug\ConsoleApp(abstract classes and interfaces).exe.config
+C:\С#\75\ConsoleApp(abstract classes and interfaces)\bin\Debug\ConsoleApp(abstract classes and interfaces).exe
+C:\С#\75\ConsoleApp(abstract classes and interfaces)\bin\Debug\ConsoleApp(abstract classes and interfaces).pdb
+C:\С#\75\ConsoleApp(abstract classes and interfaces)\obj\Debug\ConsoleApp(abstract classes and interfaces).csproj.AssemblyReference.cache
+C:\С#\75\ConsoleApp(abstract classes and interfaces)\obj\Debug\ConsoleApp(abstract classes and interfaces).csproj.CoreCompileInputs.cache
+C:\С#\75\ConsoleApp(abstract classes and interfaces)\obj\Debug\ConsoleApp(abstract classes and interfaces).exe
+C:\С#\75\ConsoleApp(abstract classes and interfaces)\obj\Debug\ConsoleApp(abstract classes and interfaces).pdb
